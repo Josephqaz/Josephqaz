@@ -1,0 +1,53 @@
+name: Sync profile README
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync notes from josephqaz.dev Atom feed
+        run: node scripts/update-notes.mjs
+
+      - name: Commit changes if any
+        run: |
+          if ! git diff --quiet README.md README.es.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md README.es.md
+            git commit -m "chore: sync recent technical notes"
+            git push
+          fi
+
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate cobalt snake SVGs (light and dark)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=#2952e3&color_dots=#eceef1,#dbe3ff,#9cb3ff,#5b7cfa,#2952e3
+            dist/snake-dark.svg?palette=github-dark&color_snake=#6d8bff&color_dots=#181a1f,#1b2442,#203377,#2952e3,#6d8bff
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

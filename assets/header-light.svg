@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="172" viewBox="0 0 880 172" role="img" aria-labelledby="title desc">
+  <title id="title">Joseph Rhomandt · Security Audits and Backend Engineering</title>
+  <desc id="desc">Profile header for Joseph Rhomandt with live endpoints at josephqaz.dev.</desc>
+  <defs>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="171" rx="8" fill="#f7f8fa" stroke="#cdd2da" />
+
+  <!-- Monogram mark -->
+  <rect x="32" y="32" width="34" height="34" rx="6" fill="#0f172a" />
+  <text x="41" y="54" class="mono" font-size="14" font-weight="700" fill="#eceef1">jq</text>
+  <circle cx="59" cy="52" r="2.2" fill="#8aa2ff" />
+
+  <!-- Identity -->
+  <text x="78" y="56" class="sans" font-size="24" font-weight="700" fill="#0f172a" letter-spacing="-0.4">Joseph Rhomandt</text>
+  <text x="32" y="92" class="sans" font-size="14.5" font-weight="400" fill="#475569">Offensive &amp; defensive security · Backend engineering</text>
+
+  <!-- Real domain & curl reference -->
+  <rect x="32" y="114" width="128" height="28" rx="6" fill="#e4eafc" stroke="#b8c6f7" />
+  <text x="45" y="132" class="mono" font-size="12" font-weight="600" fill="#2952e3">josephqaz.dev</text>
+  <text x="174" y="132" class="mono" font-size="12" fill="#475569">$ curl josephqaz.dev</text>
+
+  <!-- Vertical divider -->
+  <line x1="548" y1="28" x2="548" y2="144" stroke="#cdd2da" stroke-width="1" />
+
+  <!-- Live API endpoints panel -->
+  <rect x="572" y="28" width="276" height="116" rx="6" fill="#eceef1" stroke="#cdd2da" />
+  <text x="588" y="52" class="mono" font-size="11.5" font-weight="700" fill="#2952e3">GET</text>
+  <text x="620" y="52" class="mono" font-size="11.5" fill="#0f172a">/api/me</text>
+
+  <text x="588" y="76" class="mono" font-size="11.5" font-weight="700" fill="#2952e3">GET</text>
+  <text x="620" y="76" class="mono" font-size="11.5" fill="#0f172a">/api/proyectos</text>
+
+  <text x="588" y="100" class="mono" font-size="11.5" font-weight="700" fill="#2952e3">GET</text>
+  <text x="620" y="100" class="mono" font-size="11.5" fill="#0f172a">/api/casos</text>
+
+  <text x="588" y="124" class="mono" font-size="11.5" font-weight="700" fill="#2952e3">GET</text>
+  <text x="620" y="124" class="mono" font-size="11.5" fill="#0f172a">/api/notas</text>
+</svg>
