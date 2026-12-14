@@ -8,31 +8,20 @@
   <img alt="Joseph Rhomandt, Security Audits and Backend Engineering" src="./assets/header-light.svg" width="100%">
 </picture>
 
-Systems engineering student focused on offensive and defensive cybersecurity and backend development. I audit networks and web applications, and I build the systems that need protecting.
+Systems engineering student focused on offensive and defensive security (OWASP, NIST) and backend development. I audit networks and web applications, and I build the systems that need protecting.
 
 ```bash
-curl josephqaz.dev              # plain-text profile card
-curl josephqaz.dev/api/me       # profile in JSON
-curl josephqaz.dev/api/notas    # technical notes
+curl josephqaz.dev   # plain-text card, or /api/me for JSON
 ```
-
-## What I work on
-
-- Offensive security: network and web application audits, OSINT, and penetration testing.
-- Defensive security: hardening, monitoring, and remediation plans following OWASP and NIST.
-- Backend engineering: REST APIs, asynchronous pipelines, integrations, and web applications.
 
 ## Projects
 
-**Open source**
-
-- [**Acopio**](https://github.com/Proyecto-IngSoftware/acopio): logistics coordination platform for disaster response, with shared shelter inventory, item thresholds, and deficit/surplus matching. I led the architecture and integration. (`NestJS`, `TypeScript`, `Prisma`, `PostgreSQL`, `Docker`)
-- [**MakerShop**](https://github.com/Josephqaz/MakerShop): web application for custom-product businesses covering quotes, orders, clients, and inventory. (`Full-Stack`, `REST API`)
-
-**Production (anonymized)**
-
-- **Purchasing and inventory platform**: replaces a legacy PHP system for site requisitions, tiered approvals, purchase orders, multi-warehouse kardex, and asset tracking. (`Laravel 13`, `PHP 8.4`, `PostgreSQL 18`, `Docker`)
-- **Telemetry ingestion service**: receives, validates, and stores telemetry and alarm frames for a 259-vehicle electric fleet, with an internal load simulator. (`Bun`, `TypeScript`, `Express`, `SQS FIFO`, `DynamoDB`)
+| Project | Summary | Stack |
+| :--- | :--- | :--- |
+| [**Acopio**](https://github.com/Proyecto-IngSoftware/acopio) | Disaster-response logistics: shared shelter inventory, thresholds, and deficit/surplus matching. Led architecture and integration. | `NestJS`, `Prisma`, `PostgreSQL`, `Docker` |
+| [**MakerShop**](https://github.com/Josephqaz/MakerShop) | Web app for custom-product businesses covering quotes, orders, clients, and inventory. | `Full-Stack`, `REST API` |
+| **Purchasing & inventory** *(private)* | Replaces a legacy PHP system for requisitions, tiered approvals, purchase orders, multi-warehouse kardex, and assets. | `Laravel 13`, `PHP 8.4`, `PostgreSQL 18`, `Docker` |
+| **Telemetry ingestion** *(private)* | Validates and stores telemetry and alarm frames for a 259-vehicle electric fleet, with an internal load simulator. | `Bun`, `TypeScript`, `SQS FIFO`, `DynamoDB` |
 
 ## Toolbox
 
@@ -44,8 +33,6 @@ curl josephqaz.dev/api/notas    # technical notes
 
 ## Recent technical notes
 
-Published in Spanish at [josephqaz.dev/notas](https://josephqaz.dev/notas/):
-
 <!-- NOTES:START -->
 - [Por qué definir límites y entregables evita que un proyecto se desborde](https://josephqaz.dev/notas/limites-alcance-y-entregables/) (`2026-11-25`)
 - [Por qué no usé zap-baseline.py en un sitio en producción](https://josephqaz.dev/notas/por-que-no-use-zap-baseline/) (`2026-10-23`)
@@ -53,17 +40,9 @@ Published in Spanish at [josephqaz.dev/notas](https://josephqaz.dev/notas/):
 - [Por qué tu base de datos no debería escuchar en 0.0.0.0](https://josephqaz.dev/notas/base-de-datos-0-0-0-0/) (`2026-10-23`)
 <!-- NOTES:END -->
 
-## Contributions
+**Contributions:** [**Humanizer**](https://github.com/blader/humanizer/issues/326) (reported a file-mode bug fixed upstream).
 
-- [**Humanizer**](https://github.com/blader/humanizer/issues/326): reported a bug in file mode for this Claude skill, which the maintainers fixed upstream.
-
-## Contact
-
-Case studies, projects, and technical notes live at [josephqaz.dev](https://josephqaz.dev).
-
-- Email: `contacto@josephqaz.dev`
-- Security disclosures: `security@josephqaz.dev`
-- LinkedIn: [linkedin.com/in/josephrhomandt](https://co.linkedin.com/in/josephrhomandt)
+**Contact:** [josephqaz.dev](https://josephqaz.dev) · `contacto@josephqaz.dev` · `security@josephqaz.dev` · [LinkedIn](https://co.linkedin.com/in/josephrhomandt)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Josephqaz/Josephqaz/output/snake-dark.svg">
