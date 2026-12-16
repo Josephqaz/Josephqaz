@@ -34,6 +34,7 @@ curl josephqaz.dev   # plain-text card, or /api/me for JSON
 ## Recent technical notes
 
 <!-- NOTES:START -->
+- [Reto CTF 2 Ciberseguridad 360°: análisis estático antes de la fuerza bruta](https://josephqaz.dev/notas/ctf-ciberseguridad-360/) (`2026-12-14`)
 - [Por qué definir límites y entregables evita que un proyecto se desborde](https://josephqaz.dev/notas/limites-alcance-y-entregables/) (`2026-11-25`)
 - [Por qué no usé zap-baseline.py en un sitio en producción](https://josephqaz.dev/notas/por-que-no-use-zap-baseline/) (`2026-10-23`)
 - [Swagger en producción: el mapa que le regalas al atacante](https://josephqaz.dev/notas/swagger-en-produccion/) (`2026-10-23`)
